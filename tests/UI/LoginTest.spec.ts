@@ -17,6 +17,7 @@ test.describe('Login page', () => {
     await loginPage.login(users.locked.username, users.locked.password);
     await expect(loginPage.errorMessage).toHaveText(errors.locked);
   });
+  //
 
   test('wrong password shows error', async ({ loginPage }) => {
     await loginPage.login(users.standard.username, 'wrong_password');
